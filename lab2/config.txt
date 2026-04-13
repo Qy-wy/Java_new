@@ -1,0 +1,3 @@
+D:\\java\\lab2\\task6.txt
+D:\\java\\lab2\\out6.txt
+6

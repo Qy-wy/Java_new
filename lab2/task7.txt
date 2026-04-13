@@ -1,0 +1,5 @@
+привет мир
+java is a programming language
+я изучаю программирование
+   много   пробелов   тут
+a b c d
